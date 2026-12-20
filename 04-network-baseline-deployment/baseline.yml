@@ -1,0 +1,35 @@
+---
+- name: Deploy network baseline
+  hosts: all
+  gather_facts: false
+
+  vars:
+    interfaces:
+      SW1:
+        - name: GigabitEthernet0/1
+          description: Trunk-to-SW2
+      SW2:
+        - name: GigabitEthernet0/0
+          description: Trunk-to-SW1
+      R1:
+        - name: GigabitEthernet0/0
+          description: Management
+        - name: GigabitEthernet0/1
+          description: Transit-to-R2
+      R2:
+        - name: GigabitEthernet0/0
+          description: Management
+        - name: GigabitEthernet0/1
+          description: Transit-to-R1
+
+  tasks:
+    - name: Configure standard logging
+      cisco.ios.ios_config:
+        lines:
+          - service timestamps log datetime msec
+          - logging buffered 16384 informational
+
+    - name: Configure interface descriptions
+      cisco.ios.ios_interfaces:
+        config: "{{ interfaces[inventory_hostname] }}"
+        state: merged
