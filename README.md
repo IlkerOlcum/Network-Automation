@@ -6,7 +6,7 @@ Hands-on Cisco network automation projects for **Nordbridge Logistics**, a simul
 
 | Lab | Project | Tools | Status |
 | --- | --- | --- | --- |
-| 01 | [VLAN and Trunk Automation](01-vlan-trunk-automation/) | Ansible | Planned |
+| 01 | [VLAN and Trunk Automation](01-vlan-trunk-automation/) | Ansible | Completed |
 | 02 | [OSPF Routing Automation](02-ospf-routing-automation/) | Ansible | Planned |
 | 03 | [Automated Configuration Backups](03-configuration-backup/) | Python (Netmiko) | Planned |
 | 04 | [Network Baseline Deployment](04-network-baseline-deployment/) | Ansible | Planned |
@@ -19,4 +19,4 @@ Hands-on Cisco network automation projects for **Nordbridge Logistics**, a simul
 - Python, Netmiko, Ansible and YAML inventories
 - Git for version control
 
-Each project follows the same structure: **Business Problem → Solution → Result**. Scripts, playbooks and actual validation evidence will be added as the labs are completed. All results relate to the simulated environment.
+Each project follows the same structure: **Business Problem → Solution → Result**. Scripts, playbooks and validation evidence are included for completed labs. All results relate to the simulated environment.
