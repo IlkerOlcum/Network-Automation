@@ -1,3 +1,5 @@
+![Network Automation — project cover](assets/cover.jpg)
+
 # Network Automation — Python & Ansible
 
 Hands-on Cisco network automation projects for **Nordbridge Logistics**, a simulated enterprise network built in Cisco Modeling Labs (CML).
