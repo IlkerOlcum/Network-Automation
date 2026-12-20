@@ -10,7 +10,9 @@ Hands-on Cisco network automation projects for **Nordbridge Logistics**, a simul
 | 02 | [OSPF Routing Automation](02-ospf-routing-automation/) | Ansible | Completed |
 | 03 | [Automated Configuration Backups](03-configuration-backup/) | Python (Paramiko) | Completed |
 | 04 | [Network Baseline Deployment](04-network-baseline-deployment/) | Ansible | Completed |
-| 05 | [Automated Network Validation](05-automated-network-validation/) | Python (Netmiko) | Planned |
+| 05 | [Automated Network Validation](05-automated-network-validation/) | Python (Paramiko) | Completed |
+
+All five labs are completed, with playbooks, scripts and CML test evidence.
 
 ## Lab environment
 
