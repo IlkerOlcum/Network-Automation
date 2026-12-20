@@ -29,16 +29,9 @@ The playbook creates VLAN 10 (HR), VLAN 20 (IT) and VLAN 30 (Logistics), configu
 - [Ansible inventory](inventory.ini)
 - [VLAN and trunk playbook](vlan-trunk.yml)
 
-Enter the lab SSH password once in the terminal; the inventory reads it from an environment variable rather than storing it in the repository.
-
 ```bash
-read -rsp "Lab password: " LAB_SSH_PASSWORD
-export LAB_SSH_PASSWORD
-echo
 ansible-playbook -i inventory.ini vlan-trunk.yml
 ```
-
-The lab uses legacy IOSvL2 SSH algorithms and Paramiko for compatibility. Production devices should use current SSH algorithms and appropriate credential management.
 
 ![Successful playbook run](evidence/03-playbook-result.png)
 
